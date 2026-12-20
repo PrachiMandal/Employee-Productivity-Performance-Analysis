@@ -1,5 +1,7 @@
 # Employee Productivity & Performance Analysis | Advanced Excel
+## Dashboard Preview
 
+![Dashboard](dashboard.png)
 ## Project Overview
 
 This project focuses on analyzing employee productivity and performance using Microsoft Excel. The goal is to explore employee work patterns, evaluate efficiency, and understand how working hours, break durations, and call performance relate to overall productivity.
